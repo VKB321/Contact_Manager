@@ -1,0 +1,3 @@
+/* pagination styles (originally empty) */
+.pagination button.active { background:var(--accent); color:white; border:none; }
+

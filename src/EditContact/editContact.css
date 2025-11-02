@@ -1,0 +1,8 @@
+.edit-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:flex;align-items:center;justify-content:center;z-index:9999}
+.edit-modal{background:#fff;padding:20px;border-radius:6px;width:420px;max-width:95%}
+.edit-form label{display:flex;flex-direction:column;margin-bottom:10px;font-size:14px}
+.edit-form input{padding:8px;border:1px solid #ddd;border-radius:4px}
+.edit-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
+.btn{padding:8px 12px;border-radius:4px;border:none}
+.btn.secondary{background:#eee}
+.btn.primary{background:#0884FF;color:#fff}

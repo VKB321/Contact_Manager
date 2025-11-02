@@ -1,0 +1,11 @@
+/* Basic responsive signin styles */
+.signupContainer, .signinContainer { display: flex; justify-content: center; align-items: center; width: 100%; padding: 30px 10px; }
+.signupContainer2, .signinContainer2 { display:flex; flex-direction: column; width: 90%; max-width: 640px; background-color: rgb(219,241,255); padding: 20px; border-radius: 8px; }
+.forminput { margin: 12px 0; padding: 10px; width: 100%; box-sizing: border-box; }
+.formsubmitinput { margin: 12px 0; padding: 10px; width: 100%; }
+
+@media (max-width: 480px) {
+  .signupContainer2, .signinContainer2 { width: 96%; padding: 12px; }
+  .forminput { font-size: 14px; padding: 8px; }
+}
+

@@ -1,0 +1,107 @@
+body {
+    overflow-y: hidden; /* Hide vertical scrollbar */
+    overflow-x: hidden; /* Hide horizontal scrollbar */
+  }
+.signupContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 98.7vw;
+    height: 96vh;
+}
+.signupContainer2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 82vw;
+    height: 67vh;
+    background-color: rgb(219, 241, 255);
+    border-radius: 10px;
+    margin-left: 25px;
+}
+
+.forminput {
+    display: block;
+    margin: 20px;
+    padding: 2vh 5.2vw 1.7vh 5.2vw;
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+.formsubmitinput {
+    display: block;
+    margin: 20px;
+    padding: 9px 10.1vw;
+    background-color: rgb(96, 157, 238);
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+
+.signupContainer h1, p {
+    margin-bottom: 30px;
+}
+
+.signinbutton {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 9px 10.5vw;
+}
+
+.circle {
+position: absolute;
+width: 270px;
+height: 270px;
+left: -45px;
+top: -44px;
+background: #B2DFFF;
+border-radius: 50%
+}
+
+.circle2 {
+    position: absolute;
+    width: 270px;
+    height: 270px;
+    left: 85vw;
+    top: 63vh;
+    background: #B2DFFF;
+    transform: rotate(100.53deg);
+    border-radius: 50%;
+    
+
+}
+
+.image {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    left: 76vw;
+    top: 150px;
+    
+}
+
+.image2{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    left: 13vw;
+    top: 52vh;
+}
+    
+
+@media (max-width: 1024px) {
+  .signupContainer { width: 100vw; height: auto; padding: 30px 10px; }
+  .signupContainer2 { width: 90%; height: auto; margin-left: 0; padding: 20px; }
+  .forminput { margin: 12px auto; padding: 10px; width: 90%; box-sizing: border-box; }
+  .formsubmitinput, .signinbutton { padding: 10px 20px; width: 90%; margin: 12px auto; }
+  .signupContainer h1, p { text-align: center; }
+  .circle, .circle2, .image, .image2 { display: none; }
+}
+
+@media (max-width: 480px) {
+  .signupContainer { padding: 12px 8px; }
+  .signupContainer2 { width: 96%; padding: 12px; }
+  .forminput { padding: 8px; font-size: 14px; }
+  .formsubmitinput, .signinbutton { padding: 10px; font-size: 15px; }
+}
+
+
